@@ -1137,7 +1137,7 @@
     </h1>
     <p class="hero-title">Senior SQA Engineer · ISTQB® Certified</p>
     <p class="hero-desc">
-      4+ years of expertise in manual and automated testing, leading QA strategy for enterprise-scale software across Japan and Bangladesh. Passionate about zero-defect deliveries and quality-first engineering culture.
+      5+ years of expertise in manual and automated testing, leading QA strategy for enterprise-scale software across Japan and Bangladesh. Passionate about zero-defect deliveries and quality-first engineering culture.
     </p>
     <div class="hero-actions">
       <a href="#contact" class="btn-primary">Get in Touch</a>
@@ -1152,7 +1152,7 @@
       <p>Senior SQA Engineer · BJIT Limited</p>
       <div class="stat-row">
         <div class="stat-item">
-          <div class="stat-num">4<span>+</span></div>
+          <div class="stat-num">5<span>+</span></div>
           <div class="stat-label">Years Exp.</div>
         </div>
         <div class="stat-item">
@@ -1786,17 +1786,8 @@ class Aurora {
   }
 }
 
-// ── Scanning line ──
-let scanY = 0;
-function drawScan(t) {
-  scanY = (scanY + 0.4) % H;
-  const grad = ctx.createLinearGradient(0, scanY - 60, 0, scanY + 4);
-  grad.addColorStop(0, 'rgba(74,244,200,0)');
-  grad.addColorStop(0.7, 'rgba(74,244,200,0.015)');
-  grad.addColorStop(1, 'rgba(74,244,200,0.06)');
-  ctx.fillStyle = grad;
-  ctx.fillRect(0, scanY - 60, W, 64);
-}
+// ── Scanning line removed ──
+function drawScan(t) {}
 
 // ── Diamond grid (AI/cybersecurity style) ──
 function drawHexPattern(t) {
